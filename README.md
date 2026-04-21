@@ -33,9 +33,6 @@ SunWise is your sustainable living companion. Calculate your home's solar potent
 - Theme: `src/theme/`
 - Utilities: `src/utils/`
 
-## Support
-For help, email: support@sunwise.com
 
----
 
 Enjoy your journey to a greener future with SunWise! 
